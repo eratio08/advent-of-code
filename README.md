@@ -2,6 +2,10 @@
 
 Collection of yearly [Advent of Code](https://adventofcode.com/) solution attempts.
 
+## [2026](https://adventofcode.com/2026)
+
+Learning [Roc](https://www.roc-lang.org/), feeling nostalgic.
+
 ## [2025](https://adventofcode.com/2025)
 
 Trying [Gleam](https://gleam.run/) this year.
