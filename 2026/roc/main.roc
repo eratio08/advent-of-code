@@ -1,10 +1,12 @@
 import Day01
 
+import "./input/d01" as d01 : Str
+
 main! = |args| {
 	r = match args.get(0) {
 		Err(OutOfBounds) => "Missing day argument; use e.g. '1.1'\n"
-		Ok("1.1") => Day01.p1()
-		Ok("1.2") => Day01.p2()
+		Ok("1.1") => Str.inspect(Day01.p1(d01))
+		Ok("1.2") => Str.inspect(Day01.p2(d01))
 		# Ok("2.1") => Day02.p1()
 		# Ok("2.2") => Day02.p2()
 		# Ok("3.1") => Day03.p1()
