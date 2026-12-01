@@ -1,4 +1,5 @@
 import "./input/t01" as t01 : Str
+import Lib
 
 Day01 :: {}.{
 	p1 : Str -> I64

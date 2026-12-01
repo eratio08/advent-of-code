@@ -1,0 +1,5 @@
+test:
+  roc test
+
+solve day:
+  roc main.roc {{day}}

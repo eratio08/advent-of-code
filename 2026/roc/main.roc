@@ -1,36 +1,58 @@
 import Day01
+# import Day02
+# import Day03
+# import Day04
+# import Day05
+# import Day06
+# import Day07
+# import Day08
+# import Day09
+# import Day10
+# import Day11
+# import Day12
 
 import "./input/d01" as d01 : Str
+# import "./input/d02" as d02 : Str
+# import "./input/d03" as d03 : Str
+# import "./input/d04" as d04 : Str
+# import "./input/d05" as d05 : Str
+# import "./input/d06" as d06 : Str
+# import "./input/d07" as d07 : Str
+# import "./input/d08" as d08 : Str
+# import "./input/d09" as d09 : Str
+# import "./input/d10" as d10 : Str
+# import "./input/d11" as d11 : Str
+# import "./input/d12" as d12 : Str
 
 main! = |args| {
 	r = match args.get(0) {
-		Err(OutOfBounds) => "Missing day argument; use e.g. '1.1'\n"
+		Err(OutOfBounds) => "Missing day argument; use e.g. '1.1'"
 		Ok("1.1") => Str.inspect(Day01.p1(d01))
 		Ok("1.2") => Str.inspect(Day01.p2(d01))
-		# Ok("2.1") => Day02.p1()
-		# Ok("2.2") => Day02.p2()
-		# Ok("3.1") => Day03.p1()
-		# Ok("3.2") => Day03.p2()
-		# Ok("4.1") => Day04.p1()
-		# Ok("4.2") => Day04.p2()
-		# Ok("5.1") => Day05.p1()
-		# Ok("5.2") => Day05.p2()
-		# Ok("6.1") => Day06.p1()
-		# Ok("6.2") => Day06.p2()
-		# Ok("7.1") => Day07.p1()
-		# Ok("7.2") => Day07.p2()
-		# Ok("8.1") => Day08.p1()
-		# Ok("8.2") => Day08.p2()
-		# Ok("9.1") => Day09.p1()
-		# Ok("9.2") => Day09.p2()
-		# Ok("10.1") => Day10.p1()
-		# Ok("10.2") => Day10.p2()
-		# Ok("11.1") => Day11.p1()
-		# Ok("11.2") => Day11.p2()
-		# Ok("12.1") => Day12.p1()
-		# Ok("12.2") => Day12.p2()
-		_ => "Unknown day\n"
+		# Ok("2.1") => Str.inspect(Day02.p1(d02))
+		# Ok("2.2") => Str.inspect(Day02.p2(d02))
+		# Ok("3.1") => Str.inspect(Day03.p1(d03))
+		# Ok("3.2") => Str.inspect(Day03.p2(d03))
+		# Ok("4.1") => Str.inspect(Day04.p1(d04))
+		# Ok("4.2") => Str.inspect(Day04.p2(d04))
+		# Ok("5.1") => Str.inspect(Day05.p1(d05))
+		# Ok("5.2") => Str.inspect(Day05.p2(d05))
+		# Ok("6.1") => Str.inspect(Day06.p1(d06))
+		# Ok("6.2") => Str.inspect(Day06.p2(d06))
+		# Ok("7.1") => Str.inspect(Day07.p1(d07))
+		# Ok("7.2") => Str.inspect(Day07.p2(d07))
+		# Ok("8.1") => Str.inspect(Day08.p1(d08))
+		# Ok("8.2") => Str.inspect(Day08.p2(d08))
+		# Ok("9.1") => Str.inspect(Day09.p1(d09))
+		# Ok("9.2") => Str.inspect(Day09.p2(d09))
+		# Ok("10.1") => Str.inspect(Day10.p1(d10))
+		# Ok("10.2") => Str.inspect(Day10.p2(d10))
+		# Ok("11.1") => Str.inspect(Day11.p1(d11))
+		# Ok("11.2") => Str.inspect(Day11.p2(d11))
+		# Ok("12.1") => Str.inspect(Day12.p1(d12))
+		# Ok("12.2") => Str.inspect(Day12.p2(d12))
+		_ => "Unknown day"
 	}
-	echo!(r)
+	echo!("${r}\n")
 	Ok({})
 }
