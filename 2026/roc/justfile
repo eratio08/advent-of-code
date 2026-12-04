@@ -3,3 +3,6 @@ test:
 
 solve day:
   roc main.roc {{day}}
+
+build:
+  roc build --opt=speed --output=aoc main.roc
