@@ -1,7 +1,7 @@
 Lib :: {}.{
-	echo : a -> a
-	echo = |arg| {
-		dbg arg
+	echo : a, Str -> a
+	echo = |arg, tag| {
+		dbg (tag, arg)
 		arg
 	}
 }
