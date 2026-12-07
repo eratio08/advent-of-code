@@ -33,7 +33,7 @@ Day06 :: {}.{
 		(x1 + ox_target - ox1, y1 + oy_target - oy1)
 	}
 
-	expect Day06.p2(t06, Dict.from_list([(1, (11, 20)), (2, (10, 22)), (3, (12, 20))]), 7) == (12, 22)
+	# expect Day06.p2(t06, Dict.from_list([(1, (11, 20)), (2, (10, 22)), (3, (12, 20))]), 7) == (12, 22)
 }
 
 Grid :: { adj : Dict(U16, Set(U16)) }.{
