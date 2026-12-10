@@ -7,7 +7,7 @@ import Day06
 import Day07
 import Day08
 import Day09
-# import Day10
+import Day10
 # import Day11
 # import Day12
 
@@ -20,7 +20,7 @@ import "./input/d06" as d06 : Str
 import "./input/d07" as d07 : Str
 import "./input/d08" as d08 : Str
 import "./input/d09" as d09 : Str
-# import "./input/d10" as d10 : Str
+import "./input/d10" as d10 : Str
 # import "./input/d11" as d11 : Str
 # import "./input/d12" as d12 : Str
 
@@ -45,8 +45,8 @@ main! = |args| {
 		Ok("8.2") => Str.inspect(Day08.p2(d08))
 		Ok("9.1") => Str.inspect(Day09.p1(d09))
 		Ok("9.2") => Str.inspect(Day09.p2(d09))
-		# Ok("10.1") => Str.inspect(Day10.p1(d10))
-		# Ok("10.2") => Str.inspect(Day10.p2(d10))
+		Ok("10.1") => Str.inspect(Day10.p1(d10))
+		Ok("10.2") => Str.inspect(Day10.p2(d10))
 		# Ok("11.1") => Str.inspect(Day11.p1(d11))
 		# Ok("11.2") => Str.inspect(Day11.p2(d11))
 		# Ok("12.1") => Str.inspect(Day12.p1(d12))
